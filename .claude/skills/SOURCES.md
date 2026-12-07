@@ -1,0 +1,30 @@
+# Third-party UI design skills
+
+Copied from upstream at the commits below. Each folder keeps its upstream LICENSE.
+To update a skill, re-copy its folder from the upstream repo.
+
+| Skill folder | Upstream | Commit | License |
+|---|---|---|---|
+| astryx | github.com/meta/astryx (plugins/astryx/skills/astryx) | 08c8090 | MIT |
+| hallmark | github.com/Nutlope/hallmark (skills/hallmark) | 04977e1 | MIT |
+| 21st-ui | github.com/21st-dev/magic-mcp (skills/21st-ui) | 6b5299e | ISC |
+| hairline-create, hairline-adopt | github.com/lucasmarkes/hairline (skills/) | 034f4bf | MIT |
+| unslop | github.com/heydamir/unslop (skills/unslop) | 8091f22 | CC-BY-4.0 (Damir Sokolovsky) |
+
+Extra setup:
+- astryx: needs the CLI, `npm i -g @astryxdesign/cli`.
+- 21st-ui: needs the `21st` MCP server in `/.mcp.json` and a key from https://21st.dev/mcp in `API_KEY_21ST`.
+- unslop: browser snapshots use Playwright; story videos also need ffmpeg.
+- hallmark: generated images only if `TOGETHER_API_KEY` is set (optional).
+
+
+| Skill folder(s) | Upstream | Commit | License |
+|---|---|---|---|
+| `emil-design-eng`, `animate`, `animate-expo`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-emil`, `ask-sonner`, `break-ui`, `choreograph`, `find-animation-opportunities`, `fix-layout-shift`, `gestures`, `improve-animations`, `learn-taste`, `mobile-native`, `pick-ui-library`, `prototype`, `remove-animations`, `review-animations`, `write-swift` | github.com/emilkowalski/skill (`skills/`) | f2a50de | MIT |
+| `impeccable` | github.com/pbakaus/impeccable (`.claude/skills/impeccable`) | 2c8eadf | Apache-2.0 |
+| `design-taste-frontend` | github.com/Leonxlnx/taste-skill (`skills/taste-skill`) | 952435f | MIT |
+
+Notes:
+- `impeccable/scripts/impeccable` downloads its engine binary from the project's GitHub releases on first run.
+- `design-taste-frontend` registers a Stop hook (in its SKILL.md frontmatter) that runs `scripts/gate.mjs` with Node 22+ while the skill is active.
+- To update, re-copy the folders from upstream and bump the commits above.
