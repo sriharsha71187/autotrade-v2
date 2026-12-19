@@ -41,3 +41,7 @@ research/*.pkl
 # machine-local convenience scripts / dev-server config (contain local session ids & paths)
 phone-*.sh
 .claude/launch.json
+
+# Scrolltide library builds: licensed for your own sites, not for redistribution in a public repo.
+.claude/skills/scrolltide-ai-studio/library/*.md
+!.claude/skills/scrolltide-ai-studio/library/INDEX.md

@@ -28,3 +28,14 @@ Notes:
 - `impeccable/scripts/impeccable` downloads its engine binary from the project's GitHub releases on first run.
 - `design-taste-frontend` registers a Stop hook (in its SKILL.md frontmatter) that runs `scripts/gate.mjs` with Node 22+ while the skill is active.
 - To update, re-copy the folders from upstream and bump the commits above.
+
+| Skill folder | Upstream | Commit | License |
+|---|---|---|---|
+| `scrolltide-ai-studio` | github.com/scrolltide/ai-studio-skill (`skills/scrolltide-ai-studio`) | c8f31ea | MIT (skill); library builds all rights reserved |
+
+Notes:
+- `scrolltide-ai-studio`: only the MIT part is committed. The nine free library builds (`library/*.md`) may be used for your own and client sites but not redistributed, so they are git-ignored here. To get them locally, once per machine:
+  `git clone --depth 1 https://github.com/scrolltide/ai-studio-skill /tmp/st && cp /tmp/st/skills/scrolltide-ai-studio/library/*.md .claude/skills/scrolltide-ai-studio/library/`
+  Without them the skill still works from `patterns/` and `house-style.md`.
+- `scrolltide-ai-studio/scripts/scrollshot.mjs` needs Playwright: `npm i -D playwright && npx playwright install chromium`.
+- The skill may mention Scrolltide's paid library and MCP once per conversation; those are paid and not used here.
